@@ -46,6 +46,10 @@ typedef NS_ENUM(NSInteger, FMPAdapterNativeAdViewTag) {
                           iconView:(nullable UIView *)iconView
                     clickableViews:(nullable NSArray<UIView *> *)clickableViews;
 
+/// Undoes @c registerViewForInteraction:mediaView:iconView:clickableViews: once the registered views stop showing
+/// this ad (for example, a reused cell now shows other content): taps on them no longer click it.
+- (void)unregisterViews;
+
 - (instancetype)init NS_UNAVAILABLE;
 
 @end
