@@ -22,43 +22,15 @@
 		</data>
 		<key>Headers/FMPAdapterNativeAdAssets.h</key>
 		<data>
-		6svssy6sIS+UDGRdg9LhVL6To80=
+		U8w6WLA9pGbO7OtAmbmVJlsnBBU=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		h1gYvQrDmegMdLNZCrz1OKdKEpA=
+		oGPbc8yx6TNrqSSFLeh2KiYMljI=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
 		3Bc1O1WdiE2adXymwf3XrQO+dfQ=
-		</data>
-		<key>PrivateHeaders/FMPAdapterInternal.h</key>
-		<data>
-		6U67GORZowjYytWiMQe2fC35fl0=
-		</data>
-		<key>PrivateHeaders/FMPAdapterNativeAdAssetsInternal.h</key>
-		<data>
-		2tUYzZcHIQp4b5TqgxixzYePKS0=
-		</data>
-		<key>PrivateHeaders/FMPAdapterPrivateAd.h</key>
-		<data>
-		1LieJzth7AJtscTujiAZGJE2BPo=
-		</data>
-		<key>PrivateHeaders/FMPAdapterPrivateBannerAd.h</key>
-		<data>
-		16M0vrwsfs+/4Kxp1KnMgJdZYVA=
-		</data>
-		<key>PrivateHeaders/FMPAdapterPrivateFullscreenAd.h</key>
-		<data>
-		kCj16Br43nud1gYbXtcadcjoAvM=
-		</data>
-		<key>PrivateHeaders/FMPAdapterPrivateNativeAd.h</key>
-		<data>
-		O3qrHxY2NSYSlGBe6waNE3Hmpkw=
-		</data>
-		<key>PrivateHeaders/FMPAdapterPrivateUnitControllerAd.h</key>
-		<data>
-		Uxz9GW1JCxRhZy3BJkGJXS2XCzE=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -95,7 +67,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZfJJDG0nsBcxdDhhlI/NUx3QoE01xqItHa8h1csPLLw=
+			8BG5KtSxGCw2vFznM1NGhNSh/YKufFnNoacY5NEWVtc=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -103,55 +75,6 @@
 			<key>hash2</key>
 			<data>
 			5xc4C3HM66OqDjjAPaqGr/a49CIfsdoeCPfYnDqu7Ow=
-			</data>
-		</dict>
-		<key>PrivateHeaders/FMPAdapterInternal.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			r32peg4hM0T7iao4nu60TCuWyeUU85yKYOk3yG6c6aE=
-			</data>
-		</dict>
-		<key>PrivateHeaders/FMPAdapterNativeAdAssetsInternal.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			+GctYL9+xAHIzsLzsVA31qhhL057PNgU+wYGlf2krU4=
-			</data>
-		</dict>
-		<key>PrivateHeaders/FMPAdapterPrivateAd.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			ex8WxpRLI5Qt6pTx3wu6+ak7FsBpNo7S97YtIU1UNvo=
-			</data>
-		</dict>
-		<key>PrivateHeaders/FMPAdapterPrivateBannerAd.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			oMksQ/AUkDLKYOoFNNzYlGAYVUKDUt0ZjBSDVyc6xxs=
-			</data>
-		</dict>
-		<key>PrivateHeaders/FMPAdapterPrivateFullscreenAd.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			f6Jzk/tQlt+VoBnSx/UrSb/kDSHLqmPKUenUpUDS8NI=
-			</data>
-		</dict>
-		<key>PrivateHeaders/FMPAdapterPrivateNativeAd.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			jfeOCQpiQizssWXZ73BlWe9R0gXeK8WqEzNDcJNAgys=
-			</data>
-		</dict>
-		<key>PrivateHeaders/FMPAdapterPrivateUnitControllerAd.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			ksWpVeTRzRGGaDLKzJ++DbwqC9iFNX8JNRgG20NUHWk=
 			</data>
 		</dict>
 	</dict>
