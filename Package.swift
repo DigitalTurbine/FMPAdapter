@@ -16,7 +16,7 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/DigitalTurbine/DTExchangeSDK-iOS-SPM", .exact("8.5.3"))
+        .package(url: "https://github.com/DigitalTurbine/DTExchangeSDK-iOS-SPM", .exact("8.5.4"))
     ],
     targets: [
         .target(
@@ -29,8 +29,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "FMPAdapter",
-            url: "https://cdn2.inner-active.mobi/fmp-sdk/files/FMPAdapter-iOS-SPM-8.5.3.zip",
-            checksum: "4025db16ba8e4a15cb9e42ca620a704034fb96c66a114af362785782e6cf0322" 
+            url: "https://cdn2.inner-active.mobi/fmp-sdk/files/FMPAdapter-iOS-SPM-8.5.4.zip",
+            checksum: "31dd17495afdc8cda3be356adc3b09ef2e3c486715d2d26e2d835f62d7b61f6b" 
         ),
     ]
 )
